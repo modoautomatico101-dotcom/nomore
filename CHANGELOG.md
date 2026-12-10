@@ -1,5 +1,10 @@
 # NoMore OS
 
+## 2.5.2 — Direct
+- El nombre se conserva legible ~840 ms; impacto N + punto, onda y disolución directa a la interfaz, sin mostrar el icono. Duración 1,65 s.
+- Icono Apple Touch recortado desde el recurso existente: sin marco exterior completo ni margen blanco añadido; iOS aplica su propia máscara.
+- Nueva ruta de icono y versión de caché. Los accesos ya instalados pueden conservar el icono anterior.
+
 ## 2.5.1 — Impact
 - Apertura de 2 segundos: nombre completo legible durante 840 ms; contracción, choque del punto rojo con N, destello localizado, onda y partículas, aparición del icono y disolución.
 - Respeta la preferencia de movimiento reducido y conserva la interacción y los datos.
