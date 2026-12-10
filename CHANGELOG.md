@@ -1,5 +1,10 @@
 # NoMore OS
 
+## 2.3 — Operations
+- Accesos rápidos configurables, sprint de 15 minutos y captura con fecha inmediata.
+- Preparación editorial opcional de 1–7 días antes, con tarea vinculada y hora editable en la publicación principal.
+- Separa las preparaciones de las publicaciones en las estadísticas del club.
+
 ## 2.2 — Liquid
 - Rojo intenso, superficies translúcidas con reflejos y desenfoque, panel de misión luminoso, anillo de progreso real y cronología por hora.
 - Icono de cabecera idéntico al archivo Apple Touch Icon, con ruta nueva para renovar la caché.
