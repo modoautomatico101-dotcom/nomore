@@ -1,5 +1,11 @@
 # NoMore OS
 
+## 2.7 — Daily Protocol
+- Marca NO.MORE. y central centrada en parte matinal, aceptación de compromisos, cierre nocturno y consulta de Tiempo de uso.
+- Registro inmutable de los compromisos aceptados y comparación con fecha/hora de finalización. Cierre con motivo de incumplimiento y datos manuales de pantalla.
+- Configuración de horas, exportación de dos eventos diarios con alarma, guía de Atajos y lectura del parte bajo demanda. Sin llamadas ni push remotos todavía.
+- Temporizador relegado a Control; misma clave de almacenamiento.
+
 ## 2.6 — Intelligence
 - Motor local de recomendaciones explicables: vencimientos, prioridad, cercanía de hora, tramo y preparación editorial. No mueve tareas automáticamente.
 - Detecta coincidencias de hora exacta, no solapamientos de duración desconocida.
