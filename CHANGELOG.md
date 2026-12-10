@@ -1,5 +1,11 @@
 # NoMore OS
 
+## 2.5 — Flow
+- Captura por voz con guardado de transcripción final si el navegador dispone de reconocimiento; alternativa mediante dictado de teclado.
+- Agenda flexible mañana, tarde, noche o cualquier momento. Las horas exactas siguen siendo opcionales.
+- Rutinas de gimnasio recurrentes desde una fecha elegida, sesiones previstas/completadas, historial y descanso/baja con motivo.
+- Animación de inicio negra de 720 ms, respeta movimiento reducido y no intercepta pulsaciones.
+
 ## 2.4 — Intention
 - Uso consciente voluntario: trabajo, vida personal, ocio elegido o no entrar.
 - Objetivo semanal de ocio configurable, registro manual separado del trabajo y vida personal, sin restricciones externas.
