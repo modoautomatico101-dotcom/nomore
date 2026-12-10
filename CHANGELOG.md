@@ -1,5 +1,8 @@
 # NoMore OS
 
+## 2.7.1 — Daily schedule
+- Horas iniciales 08:30 y 22:30; migración única de la pareja predeterminada anterior, sin cambiar otros horarios personalizados ni informes.
+
 ## 2.7 — Daily Protocol
 - Marca NO.MORE. y central centrada en parte matinal, aceptación de compromisos, cierre nocturno y consulta de Tiempo de uso.
 - Registro inmutable de los compromisos aceptados y comparación con fecha/hora de finalización. Cierre con motivo de incumplimiento y datos manuales de pantalla.
