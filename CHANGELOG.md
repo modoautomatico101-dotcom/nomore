@@ -1,5 +1,12 @@
 # NoMore OS
 
+## 2.6 — Intelligence
+- Motor local de recomendaciones explicables: vencimientos, prioridad, cercanía de hora, tramo y preparación editorial. No mueve tareas automáticamente.
+- Detecta coincidencias de hora exacta, no solapamientos de duración desconocida.
+- Tramos personalizables y preferencias de área.
+- Organización rápida de memoria, una tarea a la vez; contexto antes de usar Instagram.
+- Corrección de filtrado de rutinas de gimnasio en Club.
+
 ## 2.5.2 — Direct
 - El nombre se conserva legible ~840 ms; impacto N + punto, onda y disolución directa a la interfaz, sin mostrar el icono. Duración 1,65 s.
 - Icono Apple Touch recortado desde el recurso existente: sin marco exterior completo ni margen blanco añadido; iOS aplica su propia máscara.
