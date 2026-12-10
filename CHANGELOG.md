@@ -1,5 +1,10 @@
 # NoMore OS
 
+## 2.2 — Liquid
+- Rojo intenso, superficies translúcidas con reflejos y desenfoque, panel de misión luminoso, anillo de progreso real y cronología por hora.
+- Icono de cabecera idéntico al archivo Apple Touch Icon, con ruta nueva para renovar la caché.
+- Conservación del perfil, agenda y almacenamiento local.
+
 ## 2.1 — Personal Edition
 - Perfil local editable: nombre, alias, tratamiento, club, profesión, objetivo.
 - Horario laboral configurable, días, duración de enfoque y acento visual.
