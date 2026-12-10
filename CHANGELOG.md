@@ -1,5 +1,9 @@
 # NoMore OS
 
+## 2.5.1 — Impact
+- Apertura de 2 segundos: nombre completo legible durante 840 ms; contracción, choque del punto rojo con N, destello localizado, onda y partículas, aparición del icono y disolución.
+- Respeta la preferencia de movimiento reducido y conserva la interacción y los datos.
+
 ## 2.5 — Flow
 - Captura por voz con guardado de transcripción final si el navegador dispone de reconocimiento; alternativa mediante dictado de teclado.
 - Agenda flexible mañana, tarde, noche o cualquier momento. Las horas exactas siguen siendo opcionales.
