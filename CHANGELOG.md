@@ -1,5 +1,10 @@
 # NoMore OS
 
+## 2.4 — Intention
+- Uso consciente voluntario: trabajo, vida personal, ocio elegido o no entrar.
+- Objetivo semanal de ocio configurable, registro manual separado del trabajo y vida personal, sin restricciones externas.
+- No hay medición ni bloqueo de Instagram/reels; la apertura externa depende de iOS.
+
 ## 2.3 — Operations
 - Accesos rápidos configurables, sprint de 15 minutos y captura con fecha inmediata.
 - Preparación editorial opcional de 1–7 días antes, con tarea vinculada y hora editable en la publicación principal.
